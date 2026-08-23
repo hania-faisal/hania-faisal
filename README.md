@@ -65,19 +65,20 @@ Motivated Computer Science student at COMSATS University Islamabad with a focus 
 
 <!-- Key Projects -->
 ### 🚀 Key Projects
-- **MustaqbilAI (Agentic AI Hackathon):** Co-developed a multi-agent system for autonomous task delegation with an optimized RAG workflow[cite: 1].
+- **MustaqbilAI (Agentic AI Hackathon):** Co-developed a multi-agent system for autonomous task delegation with an optimized RAG workflow[[cite:https://mustaqbil-ai-kjc48ecxp3cdtpybxappuko.streamlit.app/].
 - **Career Counselling Chatbot:** Fine-tuned LLM conversational system focused on hallucination reduction and output control[cite: 1].
-- **Carbon Footprint Micro-Logistics Optimizer:** Graph theory & ML engine optimizing urban micro-delivery paths and real-time carbon emissions[cite: 1].
+- **Carbon Footprint Micro-Logistics Optimizer:** Graph theory & ML engine optimizing urban micro-delivery paths and real-time carbon emissions[[cite:https://micro-logistics-optimizer-cspxxpk7pp7dxkzbxqkl8s.streamlit.app/].
+- **Maison Al Bari and Amabel:** A full-stack online shop with tracking of orders.[cite:https://vercel.com/ghostdeploy/al-bari-and-amabel]
 
 ---
 
-<!-- GitHub Stats -->
+<!-- GitHub Stats 
 ### 📊 GitHub Activity
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=haniafaisal&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haniafaisal&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
+-->
 ---
 
 <!-- Connect -->
